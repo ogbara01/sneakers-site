@@ -1,0 +1,195 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+header .header-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid grey;
+}
+
+header .logo-nav h3{
+    font-size: 25px;
+    font-weight: 700;
+}
+
+header .logo-nav{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+header .nav-link a{
+    text-decoration: none;
+    font-size: 14px;
+    color: grey;
+    padding-right: 20px;
+
+}
+
+header .cart-profile{
+    gap: 30px;
+}
+
+main #hero-content {
+    margin-top: 60px;
+}
+
+
+#hero-content img{
+    width:400px ;
+    border-radius: 10px;
+    margin-left: 60px;
+}
+
+.col-lg-5 .text-content{
+    padding-top:60px ;
+}
+
+main .image-hover img{
+    margin: 10px;
+}
+
+
+.text-content h6{
+    font-size: 12px;
+    color: gray;
+    padding-bottom: 10px;
+}
+
+.text-content h1{
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+.text-content p{
+    color: gray;
+}
+
+.text-content .price h2{
+    font-weight: 700;
+}
+
+.text-content .price{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.text-content #span{
+    color: white;
+    background-color: black;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.buttons-buttom{
+    margin-top: 20px;
+
+}
+
+#btn1{
+    background-color: aliceblue;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    
+}
+
+#btn1 svg{
+    padding-bottom: 5px;
+}
+
+span{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#btn2{
+    align-items: center;
+    padding: 10px 50px;
+    font-size: 12px;
+    font-weight: 600;
+    background-color:#f27916 ;
+    border: none;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+
+
+/* RESPONSIVENESS MOBILE */
+@media(max-width:992px){
+    .nav-link a{
+        display: none;
+    }
+
+    .col-lg-5 #hero-img{
+        margin:0;
+        padding: 0;
+        width: 100%;
+        margin: auto;
+        margin-top: -60px;
+    }
+
+    .col-lg-5 .image-hover img{
+       display: none;
+    }
+
+    #hero-content img{
+        margin: 0;
+    }
+
+    .col-lg-5 .text-content{
+        width: 100%;
+    }
+
+    .text-content{
+        width: 80%;
+        margin: 0 auto;
+        padding-bottom: 20px;
+    }
+
+    .text-content h1{
+        font-size: 30px;
+    }
+
+    .text-content h6{
+        font-size: 20px;
+    }
+
+
+    .text-content p{
+        width:100% ;
+        
+    }
+
+    .text-content .price-flex{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .buttons-buttom  #btn1{
+        width: 100%;
+        margin-bottom:20px ;
+        
+    }
+
+    .buttons-buttom  #btn2{
+        width: 100%;
+        margin: 0;        
+    }
+}
+
+@media(min-width:991px){
+   .logo-nav svg{
+    display: none;
+   } 
+}
